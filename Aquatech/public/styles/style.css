@@ -1,0 +1,201 @@
+/* Adicionar aqui toda a estilização criada para sua aplicação. */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header {
+    background-color: #002d5b; 
+    padding: 20px 0;
+    color: white;
+}
+
+.titulo {
+    font-weight: bold;
+    color: #40c4ff; 
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.navbar li {
+    margin-left: 20px;
+    color: white;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #40c4ff;
+}
+
+.agora a {
+    font-weight: bold;
+    border-bottom: 2px solid #40c4ff;
+}
+
+
+.banner {
+    height: 400px;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://sptech.school/wp-content/uploads/2025/02/sptech_principal.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 30px;
+    text-align: center;
+}
+
+.banner span {
+    color: #40c4ff;
+}
+
+.social {
+    padding: 50px 0;
+}
+
+.boxes {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+
+.box {
+    background-color: white;
+    padding: 20px;
+    width: 30%;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.box h4 {
+    color: #002d5b;
+    margin-bottom: 10px;
+}
+
+.simulador {
+    padding: 50px 0;
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login {
+    width: 100%;
+    min-height: 80vh; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    padding: 50px 0;
+}
+
+.login .container {
+    justify-content: center; 
+    width: 100%;
+}
+
+.card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 400px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+    color: #002d5b;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.formulario .campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.formulario span {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.formulario input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline-color: #002d5b;
+}
+
+.botao {
+    width: 100%;
+    padding: 12px;
+    background-color: #002d5b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #40c4ff;
+}
+
+.simulador .container {
+    flex-direction: column;
+    text-align: justify;
+}
+
+.simulador h2 {
+    color: #002d5b;
+    margin-bottom: 20px;
+}
+
+.simulador p {
+    margin-bottom: 15px;
+}
+
+.footer {
+    background-color: #002d5b;
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.footer .container {
+    flex-direction: column;
+}
+
+.version {
+    font-size: 12px;
+    opacity: 0.7;
+}
